@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #000; /* Fondo negro */
+  color: #f4f4f4;   /* Texto claro */
+}
+
+header {
+  background: linear-gradient(90deg, #000, #ff6600); /* Negro a naranja */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #111; /* Fondo negro para el menú */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 5px 15px;
+}
+
+nav ul li a {
+  color: #ff6600; /* Naranja */
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #fff; /* Blanco al pasar el mouse */
+}
+
+section {
+  padding: 40px 20px;
+  border-bottom: 2px solid #333; /* Gris oscuro */
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ffffff; /* Títulos naranjas */
+}
+
+.car-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.car-card {
+  background: #111; /* Tarjetas en negro */
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(255,102,0,0.3); /* Sombra naranja */
+  transition: transform 0.2s ease;
+}
+
+.car-card:hover {
+  transform: scale(1.05);
+}
+
+.car-card img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.car-card h3 {
+  margin: 10px 0;
+  color: #ff6600; /* Nombre en naranja */
+}
+
+.price {
+  font-weight: bold;
+  color: #ffd700; /* Precio en dorado */
+}
